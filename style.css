@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 0;
+  }
+  h1 {
+    margin-bottom: 10px;
+  }
+  .input-area {
+    margin-bottom: 10px;
+  }
+  #todoInput {
+    width: 200px;
+    padding: 5px;
+    margin-right: 5px;
+  }
+  #addBtn,
+  #loadBtn {
+    padding: 5px 10px;
+    cursor: pointer;
+    margin-right: 5px;
+  }
+  #todoList {
+    list-style-type: none;
+    padding-left: 0;
+    width: 320px;
+    margin-top: 10px;
+  }
+  #todoList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0;
+    padding: 8px;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  #todoList li:hover {
+    background-color: #ececec;
+  }
+  .title {
+    flex: 1;
+    margin-right: 10px;
+  }
+  .completed {
+    text-decoration: line-through;
+    color: gray;
+  }
+  .edit-btn,
+  .delete-btn {
+    margin-left: 5px;
+    padding: 3px 6px;
+    cursor: pointer;
+    border: none;
+    border-radius: 3px;
+  }
+  .edit-btn {
+    background-color: #ffe066;
+  }
+  .delete-btn {
+    background-color: #ff8787;
+  }
+  #infoText {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #666;
+  }
